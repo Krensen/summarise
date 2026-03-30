@@ -1,2 +1,0 @@
-* This version reads BOTH words and networds into a search structure and can
-then print out the nextwords (and count) with a query. Wow.
