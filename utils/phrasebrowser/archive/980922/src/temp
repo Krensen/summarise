@@ -1,0 +1,30 @@
+						if (disaster == TRUE)
+							break;
+
+						if (ret[lowvp] != -1 && (ret[lowvp] = getrunlen(&vp[lowvp])) < 0)
+						{
+#ifdef PHRASEDEBUG
+						printf("I've finished with this vector\n");
+#endif						       
+							ret[lowvp] = -1;
+							shittodo = FALSE;
+							smallest = docs + 1;
+						}
+
+#ifdef PHRASEDEBUG
+						printf("ret[lowvp]: %d lowvp: %d\n", ret[lowvp], lowvp);
+#endif						       
+				
+/*						shittodo = FALSE;
+						smallest = docs + 1;
+						for(i=0;i<y;i++)
+							if (ret[i] < smallest && ret[i] != -1)
+							{
+								lowvp = i;				
+								smallest = ret[i];
+#ifdef PHRASEDEBUG
+								printf("ret[%d] (%d) < smallest, lowvp: %d\n", i, ret[i], lowvp);
+#endif						       
+								shittodo = TRUE;
+							}
+*/

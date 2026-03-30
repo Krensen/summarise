@@ -1,0 +1,267 @@
+if (scmp(punct, " \0"))
+  return 0;
+if (scmp(punct, ", \0"))
+  return 1;
+if (scmp(punct, ". \0"))
+  return 2;
+if (scmp(punct, ".\0"))
+  return 3;
+if (scmp(punct, " (\0"))
+  return 4;
+if (scmp(punct, "/\0"))
+  return 5;
+if (scmp(punct, " &\0"))
+  return 6;
+if (scmp(punct, ": \0"))
+  return 7;
+if (scmp(punct, ") \0"))
+  return 8;
+if (scmp(punct, "&\0"))
+  return 9;
+if (scmp(punct, ":\0"))
+  return 10;
+if (scmp(punct, " - \0"))
+  return 11;
+if (scmp(punct, " \"\0"))
+  return 12;
+if (scmp(punct, "; \0"))
+  return 13;
+if (scmp(punct, ",\0"))
+  return 14;
+if (scmp(punct, " & \0"))
+  return 15;
+if (scmp(punct, "); \0"))
+  return 16;
+if (scmp(punct, "\" \0"))
+  return 17;
+if (scmp(punct, "(\0"))
+  return 18;
+if (scmp(punct, "@\0"))
+  return 19;
+if (scmp(punct, "., \0"))
+  return 20;
+if (scmp(punct, "), \0"))
+  return 21;
+if (scmp(punct, " '\0"))
+  return 22;
+if (scmp(punct, " $\0"))
+  return 23;
+if (scmp(punct, "! \0"))
+  return 24;
+if (scmp(punct, "? \0"))
+  return 25;
+if (scmp(punct, " : \0"))
+  return 26;
+if (scmp(punct, "). \0"))
+  return 27;
+if (scmp(punct, " -- \0"))
+  return 28;
+if (scmp(punct, " [\0"))
+  return 29;
+if (scmp(punct, "://\0"))
+  return 30;
+if (scmp(punct, ". (\0"))
+  return 31;
+if (scmp(punct, ",\" \0"))
+  return 32;
+if (scmp(punct, " | \0"))
+  return 33;
+if (scmp(punct, "\"\0"))
+  return 34;
+if (scmp(punct, "[\0"))
+  return 35;
+if (scmp(punct, ". \"\0"))
+  return 36;
+if (scmp(punct, ".\" \0"))
+  return 37;
+if (scmp(punct, "\% \0"))
+  return 38;
+if (scmp(punct, "&#\0"))
+  return 39;
+if (scmp(punct, "] \0"))
+  return 40;
+if (scmp(punct, " {\0"))
+  return 41;
+if (scmp(punct, ", \"\0"))
+  return 42;
+if (scmp(punct, " &#\0"))
+  return 43;
+if (scmp(punct, ";\0"))
+  return 44;
+if (scmp(punct, ": (\0"))
+  return 45;
+if (scmp(punct, ".&\0"))
+  return 46;
+if (scmp(punct, "...\0"))
+  return 47;
+if (scmp(punct, " / \0"))
+  return 48;
+if (scmp(punct, " #\0"))
+  return 49;
+if (scmp(punct, "$\0"))
+  return 50;
+if (scmp(punct, "é\0"))
+  return 51;
+if (scmp(punct, " ; \0"))
+  return 52;
+if (scmp(punct, ": \"\0"))
+  return 53;
+if (scmp(punct, ", &\0"))
+  return 54;
+if (scmp(punct, ",&\0"))
+  return 55;
+if (scmp(punct, "© \0"))
+  return 56;
+if (scmp(punct, "/ \0"))
+  return 57;
+if (scmp(punct, " -\0"))
+  return 58;
+if (scmp(punct, "... \0"))
+  return 59;
+if (scmp(punct, "=\0"))
+  return 60;
+if (scmp(punct, "#\0"))
+  return 61;
+if (scmp(punct, "):\0"))
+  return 62;
+if (scmp(punct, "# \0"))
+  return 63;
+if (scmp(punct, "): \0"))
+  return 64;
+if (scmp(punct, ".) \0"))
+  return 65;
+if (scmp(punct, ",' \0"))
+  return 66;
+if (scmp(punct, ", '\0"))
+  return 67;
+if (scmp(punct, "* \0"))
+  return 68;
+if (scmp(punct, ". &\0"))
+  return 69;
+if (scmp(punct, ")\0"))
+  return 70;
+if (scmp(punct, " = \0"))
+  return 71;
+if (scmp(punct, " *\0"))
+  return 72;
+if (scmp(punct, ", (\0"))
+  return 73;
+if (scmp(punct, " * \0"))
+  return 74;
+if (scmp(punct, ", $\0"))
+  return 75;
+if (scmp(punct, ". &#\0"))
+  return 76;
+if (scmp(punct, " © \0"))
+  return 77;
+if (scmp(punct, ". : \0"))
+  return 78;
+if (scmp(punct, "\", \0"))
+  return 79;
+if (scmp(punct, "\". \0"))
+  return 80;
+if (scmp(punct, " . . . \0"))
+  return 81;
+if (scmp(punct, " # \0"))
+  return 82;
+if (scmp(punct, "], \0"))
+  return 83;
+if (scmp(punct, "\" (\0"))
+  return 84;
+if (scmp(punct, "/~\0"))
+  return 85;
+if (scmp(punct, ".), \0"))
+  return 86;
+if (scmp(punct, ")(\0"))
+  return 87;
+if (scmp(punct, " /\0"))
+  return 88;
+if (scmp(punct, " .\0"))
+  return 89;
+if (scmp(punct, "[ \0"))
+  return 90;
+if (scmp(punct, " , \0"))
+  return 91;
+if (scmp(punct, "; (\0"))
+  return 92;
+if (scmp(punct, ". '\0"))
+  return 93;
+if (scmp(punct, ".' \0"))
+  return 94;
+if (scmp(punct, "{\0"))
+  return 95;
+if (scmp(punct, " + \0"))
+  return 96;
+if (scmp(punct, ". [\0"))
+  return 97;
+if (scmp(punct, " . \0"))
+  return 98;
+if (scmp(punct, "?\" \0"))
+  return 99;
+if (scmp(punct, " - (\0"))
+  return 100;
+if (scmp(punct, ".# \0"))
+  return 101;
+if (scmp(punct, ".-\0"))
+  return 102;
+if (scmp(punct, ") (\0"))
+  return 103;
+if (scmp(punct, " $ \0"))
+  return 104;
+if (scmp(punct, ": $\0"))
+  return 105;
+if (scmp(punct, ". - \0"))
+  return 106;
+if (scmp(punct, " ... \0"))
+  return 107;
+if (scmp(punct, "]\0"))
+  return 108;
+if (scmp(punct, "] (\0"))
+  return 109;
+if (scmp(punct, ", & \0"))
+  return 110;
+if (scmp(punct, "é \0"))
+  return 111;
+if (scmp(punct, ".. \0"))
+  return 112;
+if (scmp(punct, ") - \0"))
+  return 113;
+if (scmp(punct, " | /\0"))
+  return 114;
+if (scmp(punct, ")-\0"))
+  return 115;
+if (scmp(punct, ",\" \"\0"))
+  return 116;
+if (scmp(punct, "`\0"))
+  return 117;
+if (scmp(punct, ". $\0"))
+  return 118;
+if (scmp(punct, "\") \0"))
+  return 119;
+if (scmp(punct, ";&#\0"))
+  return 120;
+if (scmp(punct, "/$\0"))
+  return 121;
+if (scmp(punct, "\%\0"))
+  return 122;
+if (scmp(punct, " (\"\0"))
+  return 123;
+if (scmp(punct, "!! \0"))
+  return 124;
+if (scmp(punct, "*\0"))
+  return 125;
+if (scmp(punct, " : : \0"))
+  return 126;
+if (scmp(punct, "?&\0"))
+  return 127;
+
+return 128;
+
+/* if (scmp(punct, "= \0"))
+  return 128;
+if (scmp(punct, "è\0"))
+  return 129;
+if (scmp(punct, " ~ \0"))
+  return 130;
+*/
+}

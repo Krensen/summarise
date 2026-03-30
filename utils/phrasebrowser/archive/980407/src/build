@@ -1,0 +1,8 @@
+while [ true ]
+do
+	cafebuild -v /trec/e/hugh/8grams-wholedb/10/gb -x 10 -p
+	if test -r finished
+	then
+		exit
+	fi
+done

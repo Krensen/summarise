@@ -1,0 +1,383 @@
+
+if (code == 0)
+  return(" \0");
+
+if (code == 1)
+  return(", \0");
+
+if (code == 2)
+  return(". \0");
+
+if (code == 3)
+  return(".\0");
+
+if (code == 4)
+  return(" (\0");
+
+if (code == 5)
+  return("/\0");
+
+if (code == 6)
+  return(" &\0");
+
+if (code == 7)
+  return(": \0");
+
+if (code == 8)
+  return(") \0");
+
+if (code == 9)
+  return("&\0");
+
+if (code == 10)
+  return(":\0");
+
+if (code == 11)
+  return(" - \0");
+
+if (code == 12)
+  return(" \"\0");
+
+if (code == 13)
+  return("; \0");
+
+if (code == 14)
+  return(",\0");
+
+if (code == 15)
+  return(" & \0");
+
+if (code == 16)
+  return("); \0");
+
+if (code == 17)
+  return("\" \0");
+
+if (code == 18)
+  return("(\0");
+
+if (code == 19)
+  return("@\0");
+
+if (code == 20)
+  return("., \0");
+
+if (code == 21)
+  return("), \0");
+
+if (code == 22)
+  return(" '\0");
+
+if (code == 23)
+  return(" $\0");
+
+if (code == 24)
+  return("! \0");
+
+if (code == 25)
+  return("? \0");
+
+if (code == 26)
+  return(" : \0");
+
+if (code == 27)
+  return("). \0");
+
+if (code == 28)
+  return(" -- \0");
+
+if (code == 29)
+  return(" [\0");
+
+if (code == 30)
+  return("://\0");
+
+if (code == 31)
+  return(". (\0");
+
+if (code == 32)
+  return(",\" \0");
+
+if (code == 33)
+  return(" | \0");
+
+if (code == 34)
+  return("\"\0");
+
+if (code == 35)
+  return("[\0");
+
+if (code == 36)
+  return(". \"\0");
+
+if (code == 37)
+  return(".\" \0");
+
+if (code == 38)
+  return("\% \0");
+
+if (code == 39)
+  return("&#\0");
+
+if (code == 40)
+  return("] \0");
+
+if (code == 41)
+  return(" {\0");
+
+if (code == 42)
+  return(", \"\0");
+
+if (code == 43)
+  return(" &#\0");
+
+if (code == 44)
+  return(";\0");
+
+if (code == 45)
+  return(": (\0");
+
+if (code == 46)
+  return(".&\0");
+
+if (code == 47)
+  return("...\0");
+
+if (code == 48)
+  return(" / \0");
+
+if (code == 49)
+  return(" #\0");
+
+if (code == 50)
+  return("$\0");
+
+if (code == 51)
+  return("é\0");
+
+if (code == 52)
+  return(" ; \0");
+
+if (code == 53)
+  return(": \"\0");
+
+if (code == 54)
+  return(", &\0");
+
+if (code == 55)
+  return(",&\0");
+
+if (code == 56)
+  return("© \0");
+
+if (code == 57)
+  return("/ \0");
+
+if (code == 58)
+  return(" -\0");
+
+if (code == 59)
+  return("... \0");
+
+if (code == 60)
+  return("=\0");
+
+if (code == 61)
+  return("#\0");
+
+if (code == 62)
+  return("):\0");
+
+if (code == 63)
+  return("# \0");
+
+if (code == 64)
+  return("): \0");
+
+if (code == 65)
+  return(".) \0");
+
+if (code == 66)
+  return(",' \0");
+
+if (code == 67)
+  return(", '\0");
+
+if (code == 68)
+  return("* \0");
+
+if (code == 69)
+  return(". &\0");
+
+if (code == 70)
+  return(")\0");
+
+if (code == 71)
+  return(" = \0");
+
+if (code == 72)
+  return(" *\0");
+
+if (code == 73)
+  return(", (\0");
+
+if (code == 74)
+  return(" * \0");
+
+if (code == 75)
+  return(", $\0");
+
+if (code == 76)
+  return(". &#\0");
+
+if (code == 77)
+  return(" © \0");
+
+if (code == 78)
+  return(". : \0");
+
+if (code == 79)
+  return("\", \0");
+
+if (code == 80)
+  return("\". \0");
+
+if (code == 81)
+  return(" . . . \0");
+
+if (code == 82)
+  return(" # \0");
+
+if (code == 83)
+  return("], \0");
+
+if (code == 84)
+  return("\" (\0");
+
+if (code == 85)
+  return("/~\0");
+
+if (code == 86)
+  return(".), \0");
+
+if (code == 87)
+  return(")(\0");
+
+if (code == 88)
+  return(" /\0");
+
+if (code == 89)
+  return(" .\0");
+
+if (code == 90)
+  return("[ \0");
+
+if (code == 91)
+  return(" , \0");
+
+if (code == 92)
+  return("; (\0");
+
+if (code == 93)
+  return(". '\0");
+
+if (code == 94)
+  return(".' \0");
+
+if (code == 95)
+  return("{\0");
+
+if (code == 96)
+  return(" + \0");
+
+if (code == 97)
+  return(". [\0");
+
+if (code == 98)
+  return(" . \0");
+
+if (code == 99)
+  return("?\" \0");
+
+if (code == 100)
+  return(" - (\0");
+
+if (code == 101)
+  return(".# \0");
+
+if (code == 102)
+  return(".-\0");
+
+if (code == 103)
+  return(") (\0");
+
+if (code == 104)
+  return(" $ \0");
+
+if (code == 105)
+  return(": $\0");
+
+if (code == 106)
+  return(". - \0");
+
+if (code == 107)
+  return(" ... \0");
+
+if (code == 108)
+  return("]\0");
+
+if (code == 109)
+  return("] (\0");
+
+if (code == 110)
+  return(", & \0");
+
+if (code == 111)
+  return("é \0");
+
+if (code == 112)
+  return(".. \0");
+
+if (code == 113)
+  return(") - \0");
+
+if (code == 114)
+  return(" | /\0");
+
+if (code == 115)
+  return(")-\0");
+
+if (code == 116)
+  return(",\" \"\0");
+
+if (code == 117)
+  return("`\0");
+
+if (code == 118)
+  return(". $\0");
+
+if (code == 119)
+  return("\") \0");
+
+if (code == 120)
+  return(";&#\0");
+
+if (code == 121)
+  return("/$\0");
+
+if (code == 122)
+  return("\%\0");
+
+if (code == 123)
+  return(" (\"\0");
+
+if (code == 124)
+  return("!! \0");
+
+if (code == 125)
+  return("*\0");
+
+if (code == 126)
+  return(" : : \0");
+
+return " \0";

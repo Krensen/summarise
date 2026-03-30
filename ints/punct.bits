@@ -1,0 +1,338 @@
+/*
+  if (scmp(punct, "# \0") == 0)
+    return 63;
+  if (scmp(punct, "): \0") == 0)
+    return 64;
+  if (scmp(punct, ".) \0") == 0)
+    return 65;
+  if (scmp(punct, ",' \0") == 0)
+    return 66;
+  if (scmp(punct, ", '\0") == 0)
+    return 67;
+  if (scmp(punct, "* \0") == 0)
+    return 68;
+  if (scmp(punct, ". &\0") == 0)
+    return 69;
+  if (scmp(punct, ")\0") == 0)
+    return 70;
+  if (scmp(punct, " = \0") == 0)
+    return 71;
+  if (scmp(punct, " *\0") == 0)
+    return 72;
+  if (scmp(punct, ", (\0") == 0)
+    return 73;
+  if (scmp(punct, " * \0") == 0)
+    return 74;
+  if (scmp(punct, ", $\0") == 0)
+    return 75;
+  if (scmp(punct, ". &#\0") == 0)
+    return 76;
+  if (scmp(punct, " © \0") == 0)
+    return 77;
+  if (scmp(punct, ". : \0") == 0)
+    return 78;
+  if (scmp(punct, "\", \0") == 0)
+    return 79;
+  if (scmp(punct, "\". \0") == 0)
+    return 80;
+  if (scmp(punct, " . . . \0") == 0)
+    return 81;
+  if (scmp(punct, " # \0") == 0)
+    return 82;
+  if (scmp(punct, "], \0") == 0)
+    return 83;
+  if (scmp(punct, "\" (\0") == 0)
+    return 84;
+  if (scmp(punct, "/~\0") == 0)
+    return 85;
+  if (scmp(punct, ".), \0") == 0)
+    return 86;
+  if (scmp(punct, ")(\0") == 0)
+    return 87;
+  if (scmp(punct, " /\0") == 0)
+    return 88;
+  if (scmp(punct, " .\0") == 0)
+    return 89;
+  if (scmp(punct, "[ \0") == 0)
+    return 90;
+  if (scmp(punct, " , \0") == 0)
+    return 91;
+  if (scmp(punct, "; (\0") == 0)
+    return 92;
+  if (scmp(punct, ". '\0") == 0)
+    return 93;
+  if (scmp(punct, ".' \0") == 0)
+    return 94;
+  if (scmp(punct, "{\0") == 0)
+    return 95;
+  if (scmp(punct, " + \0") == 0)
+    return 96;
+  if (scmp(punct, ". [\0") == 0)
+    return 97;
+  if (scmp(punct, " . \0") == 0)
+    return 98;
+  if (scmp(punct, "?\" \0") == 0)
+    return 99;
+  if (scmp(punct, " - (\0") == 0)
+    return 100;
+  if (scmp(punct, ".# \0") == 0)
+    return 101;
+  if (scmp(punct, ".-\0") == 0)
+    return 102;
+  if (scmp(punct, ") (\0") == 0)
+    return 103;
+  if (scmp(punct, " $ \0") == 0)
+    return 104;
+  if (scmp(punct, ": $\0") == 0)
+    return 105;
+  if (scmp(punct, ". - \0") == 0)
+    return 106;
+  if (scmp(punct, " ... \0") == 0)
+    return 107;
+  if (scmp(punct, "]\0") == 0)
+    return 108;
+  if (scmp(punct, "] (\0") == 0)
+    return 109;
+  if (scmp(punct, ", & \0") == 0)
+    return 110;
+  if (scmp(punct, "é \0") == 0)
+    return 111;
+  if (scmp(punct, ".. \0") == 0)
+    return 112;
+  if (scmp(punct, ") - \0") == 0)
+    return 113;
+  if (scmp(punct, " | /\0") == 0)
+    return 114;
+  if (scmp(punct, ")-\0") == 0)
+    return 115;
+  if (scmp(punct, ",\" \"\0") == 0)
+    return 116;
+  if (scmp(punct, "`\0") == 0)
+    return 117;
+  if (scmp(punct, ". $\0") == 0)
+    return 118;
+  if (scmp(punct, "\") \0") == 0)
+    return 119;
+  if (scmp(punct, ";&#\0") == 0)
+    return 120;
+  if (scmp(punct, "/$\0") == 0)
+    return 121;
+  if (scmp(punct, "\%\0") == 0)
+    return 122;
+  if (scmp(punct, " (\"\0") == 0)
+    return 123;
+  if (scmp(punct, "!! \0") == 0)
+    return 124;
+  if (scmp(punct, "*\0") == 0)
+    return 125;
+  if (scmp(punct, " : : \0") == 0)
+    return 126;
+  return 127;
+*/
+
+  /* 
+  if (scmp(punct, "?&\0") == 0)
+    return 127;
+  if (scmp(punct, "= \0") == 0)
+    return 128;
+  if (scmp(punct, "è\0") == 0)
+    return 129;
+  if (scmp(punct, " ~ \0") == 0)
+    return 130;
+  */
+
+
+
+/*
+  if (code == 63)
+    strcpy(word, "# \0");
+
+  if (code == 64)
+    strcpy(word, "): \0");
+
+  if (code == 65)
+    strcpy(word, ".) \0");
+
+  if (code == 66)
+    strcpy(word, ",' \0");
+
+  if (code == 67)
+    strcpy(word, ", '\0");
+
+  if (code == 68)
+    strcpy(word, "* \0");
+
+  if (code == 69)
+    strcpy(word, ". &\0");
+
+  if (code == 70)
+    strcpy(word, ")\0");
+
+  if (code == 71)
+    strcpy(word, " = \0");
+
+  if (code == 72)
+    strcpy(word, " *\0");
+
+  if (code == 73)
+    strcpy(word, ", (\0");
+
+  if (code == 74)
+    strcpy(word, " * \0");
+
+  if (code == 75)
+    strcpy(word, ", $\0");
+
+  if (code == 76)
+    strcpy(word, ". &#\0");
+
+  if (code == 77)
+    strcpy(word, " © \0");
+
+  if (code == 78)
+    strcpy(word, ". : \0");
+
+  if (code == 79)
+    strcpy(word, "\", \0");
+
+  if (code == 80)
+    strcpy(word, "\". \0");
+
+  if (code == 81)
+    strcpy(word, " . . . \0");
+
+  if (code == 82)
+    strcpy(word, " # \0");
+
+  if (code == 83)
+    strcpy(word, "], \0");
+
+  if (code == 84)
+    strcpy(word, "\" (\0");
+
+  if (code == 85)
+    strcpy(word, "/~\0");
+
+  if (code == 86)
+    strcpy(word, ".), \0");
+
+  if (code == 87)
+    strcpy(word, ")(\0");
+
+  if (code == 88)
+    strcpy(word, " /\0");
+
+  if (code == 89)
+    strcpy(word, " .\0");
+
+  if (code == 90)
+    strcpy(word, "[ \0");
+
+  if (code == 91)
+    strcpy(word, " , \0");
+
+  if (code == 92)
+    strcpy(word, "; (\0");
+
+  if (code == 93)
+    strcpy(word, ". '\0");
+
+  if (code == 94)
+    strcpy(word, ".' \0");
+
+  if (code == 95)
+    strcpy(word, "{\0");
+
+  if (code == 96)
+    strcpy(word, " + \0");
+
+  if (code == 97)
+    strcpy(word, ". [\0");
+
+  if (code == 98)
+    strcpy(word, " . \0");
+
+  if (code == 99)
+    strcpy(word, "?\" \0");
+
+  if (code == 100)
+    strcpy(word, " - (\0");
+
+  if (code == 101)
+    strcpy(word, ".# \0");
+
+  if (code == 102)
+    strcpy(word, ".-\0");
+
+  if (code == 103)
+    strcpy(word, ") (\0");
+
+  if (code == 104)
+    strcpy(word, " $ \0");
+
+  if (code == 105)
+    strcpy(word, ": $\0");
+
+  if (code == 106)
+    strcpy(word, ". - \0");
+
+  if (code == 107)
+    strcpy(word, " ... \0");
+
+  if (code == 108)
+    strcpy(word, "]\0");
+
+  if (code == 109)
+    strcpy(word, "] (\0");
+
+  if (code == 110)
+    strcpy(word, ", & \0");
+
+  if (code == 111)
+    strcpy(word, "é \0");
+
+  if (code == 112)
+    strcpy(word, ".. \0");
+
+  if (code == 113)
+    strcpy(word, ") - \0");
+
+  if (code == 114)
+    strcpy(word, " | /\0");
+
+  if (code == 115)
+    strcpy(word, ")-\0");
+
+  if (code == 116)
+    strcpy(word, ",\" \"\0");
+
+  if (code == 117)
+    strcpy(word, "`\0");
+
+  if (code == 118)
+    strcpy(word, ". $\0");
+
+  if (code == 119)
+    strcpy(word, "\") \0");
+
+  if (code == 120)
+    strcpy(word, ";&#\0");
+
+  if (code == 121)
+    strcpy(word, "/$\0");
+
+  if (code == 122)
+    strcpy(word, "\%\0");
+
+  if (code == 123)
+    strcpy(word, " (\"\0");
+
+  if (code == 124)
+    strcpy(word, "!! \0");
+
+  if (code == 125)
+    strcpy(word, "*\0");
+
+  if (code == 126)
+    strcpy(word, " : : \0");
+*/
